@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Prism theme for Arctic: Zephyr - Reloaded. Changelog shown after an update (gui/windows/release_notes.py). 5101 and 5102 scroll the two texts. -->
+<window>
+	<defaultcontrol always="true">5003</defaultcontrol>
+	<coordinates>
+		<left>0</left>
+		<top>0</top>
+		<width>1920</width>
+		<height>1080</height>
+	</coordinates>
+	<controls>
+		<control type="image">
+			<left>0</left>
+			<top>0</top>
+			<width>1920</width>
+			<height>1080</height>
+			<texture>p_white.png</texture>
+			<colordiffuse>D9000000</colordiffuse>
+			<animation effect="fade" start="0" end="100" time="250">WindowOpen</animation>
+			<animation effect="fade" start="100" end="0" time="150">WindowClose</animation>
+		</control>
+		<control type="group">
+			<left>0</left>
+			<top>0</top>
+			<width>1920</width>
+			<height>1080</height>
+			<animation type="WindowOpen">
+				<effect type="fade" start="0" end="100" time="300"/>
+				<effect type="slide" start="0,60" end="0,0" time="350" tween="cubic" easing="out"/>
+			</animation>
+			<animation type="WindowClose">
+				<effect type="fade" start="100" end="0" time="150"/>
+				<effect type="slide" start="0,0" end="0,30" time="150"/>
+			</animation>
+			<control type="image">
+				<left>130</left>
+				<top>60</top>
+				<width>1660</width>
+				<height>960</height>
+				<texture>p_box.png</texture>
+				<colordiffuse>White100</colordiffuse>
+			</control>
+			<control type="image">
+				<left>162</left>
+				<top>86</top>
+				<width>52</width>
+				<height>52</height>
+				<aspectratio>keep</aspectratio>
+				<texture>$INFO[Window().Property(prism.logo)]</texture>
+			</control>
+			<control type="label">
+				<left>234</left>
+				<top>82</top>
+				<width>1520</width>
+				<height>60</height>
+				<font>MediumBold3</font>
+				<textcolor>PanelWhite100</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<scroll>true</scroll>
+				<label>Prism $INFO[Window().Property(prism.release.version)]</label>
+			</control>
+			<control type="image">
+				<left>162</left>
+				<top>154</top>
+				<width>1596</width>
+				<height>1</height>
+				<texture>p_white.png</texture>
+				<colordiffuse>Black12</colordiffuse>
+			</control>
+			<control type="grouplist" id="9100">
+				<left>1426</left>
+				<top>178</top>
+				<width>340</width>
+				<height>802</height>
+				<orientation>vertical</orientation>
+				<itemgap>4</itemgap>
+				<usecontrolcoords>true</usecontrolcoords>
+				<control type="group">
+					<width>340</width>
+					<height>68</height>
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>340</width>
+						<height>68</height>
+						<texture>p_white.png</texture>
+						<colordiffuse>$VAR[ColorHighlight]</colordiffuse>
+						<visible>Control.HasFocus(5003)</visible>
+					</control>
+					<control type="image">
+						<left>0</left>
+						<top>0</top>
+						<width>340</width>
+						<height>68</height>
+						<texture>p_fade_right.png</texture>
+						<colordiffuse>$VAR[ColorHighlightOtherBar]</colordiffuse>
+						<visible>Control.HasFocus(5003)</visible>
+					</control>
+					<control type="button" id="5003">
+						<left>0</left>
+						<top>0</top>
+						<width>340</width>
+						<height>68</height>
+						<texturefocus/>
+						<texturenofocus/>
+						<label>[UPPERCASE]$ADDON[plugin.video.prism 30459][/UPPERCASE]</label>
+						<font>Button</font>
+						<align>center</align>
+						<aligny>center</aligny>
+						<textoffsetx>0</textoffsetx>
+						<textcolor>PanelWhite100</textcolor>
+						<focusedcolor>FFFFFFFF</focusedcolor>
+						<onup>5003</onup>
+						<ondown>5003</ondown>
+						<onleft condition="Control.IsVisible(5102)">5102</onleft>
+						<onleft condition="Control.IsVisible(5101)">5101</onleft>
+						<onleft>9100</onleft>
+						<onright condition="Control.IsVisible(5101)">5101</onright>
+						<onright condition="Control.IsVisible(5102)">5102</onright>
+						<onright>9100</onright>
+					</control>
+				</control>
+			</control>
+			<control type="label">
+				<left>166</left>
+				<top>178</top>
+				<width>583</width>
+				<height>40</height>
+				<font>TinyBold2</font>
+				<textcolor>B3bbbbbb</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<label>$ADDON[plugin.video.prism 31230]</label>
+			</control>
+			<control type="textbox" id="5001">
+				<left>166</left>
+				<top>230</top>
+				<width>555</width>
+				<height>758</height>
+				<font>Mini</font>
+				<textcolor>PanelWhite100</textcolor>
+				<pagecontrol>5101</pagecontrol>
+				<autoscroll>false</autoscroll>
+				<label>$INFO[Window().Property(prism.release.changelog)]</label>
+			</control>
+			<control type="scrollbar" id="5101">
+				<left>747</left>
+				<top>230</top>
+				<width>6</width>
+				<height>758</height>
+				<orientation>vertical</orientation>
+				<showonepage>false</showonepage>
+				<texturesliderbackground colordiffuse="Black12">p_white.png</texturesliderbackground>
+				<texturesliderbar colordiffuse="B3bbbbbb">p_white.png</texturesliderbar>
+				<texturesliderbarfocus colordiffuse="$VAR[ColorHighlight]">p_white.png</texturesliderbarfocus>
+				<onup>5003</onup>
+				<ondown>5003</ondown>
+				<onleft>9100</onleft>
+				<onright condition="Control.IsVisible(5102)">5102</onright>
+				<onright>9100</onright>
+			</control>
+			<control type="label">
+				<left>805</left>
+				<top>178</top>
+				<width>583</width>
+				<height>40</height>
+				<font>TinyBold2</font>
+				<textcolor>B3bbbbbb</textcolor>
+				<align>left</align>
+				<aligny>center</aligny>
+				<label>$ADDON[plugin.video.prism 31231]</label>
+			</control>
+			<control type="textbox" id="5002">
+				<left>805</left>
+				<top>230</top>
+				<width>555</width>
+				<height>758</height>
+				<font>Mini</font>
+				<textcolor>PanelWhite100</textcolor>
+				<pagecontrol>5102</pagecontrol>
+				<autoscroll>false</autoscroll>
+				<label>$INFO[Window().Property(prism.release.news)]</label>
+			</control>
+			<control type="scrollbar" id="5102">
+				<left>1386</left>
+				<top>230</top>
+				<width>6</width>
+				<height>758</height>
+				<orientation>vertical</orientation>
+				<showonepage>false</showonepage>
+				<texturesliderbackground colordiffuse="Black12">p_white.png</texturesliderbackground>
+				<texturesliderbar colordiffuse="B3bbbbbb">p_white.png</texturesliderbar>
+				<texturesliderbarfocus colordiffuse="$VAR[ColorHighlight]">p_white.png</texturesliderbarfocus>
+				<onup>5003</onup>
+				<ondown>5003</ondown>
+				<onleft condition="Control.IsVisible(5101)">5101</onleft>
+				<onleft>9100</onleft>
+				<onright>9100</onright>
+			</control>
+		</control>
+	</controls>
+</window>

@@ -1,82 +1,61 @@
-﻿# Prism Theme for Artic Zephyr
+# Prism Theme for Arctic: Zephyr - Reloaded
 
-Prism theme styled to match **[Artic Zephyr](https://github.com/jurialmunkey/arctic.zephyr)** (Arctic Zephyr - Reloaded). Custom-styled Prism dialogs aligned with Artic Zephyr visuals.
+Makes the windows of [Prism](https://github.com/Goldenfreddy0703/Prism) look like part of **[Arctic: Zephyr - Reloaded](https://github.com/beatmasterRS/skin.arctic.zephyr.mod)**.
 
-Part of the [Prism](https://github.com/Goldenfreddy0703/Prism) ecosystem. See the [Themes wiki](https://github.com/Goldenfreddy0703/Prism/wiki/Themes) for developer documentation.
+Square dialogs, uppercase buttons, the two-colour highlight bar and the spotlight card of the skin.
 
 ## Screenshots
 
-**SmartPlay PopUp**
-
-![SmartPlay PopUp](https://github.com/Goldenfreddy0703/prism.theme.az/assets/62456796/abe21603-454c-4e07-bdc3-1781bfa5b7ec)
-
 | Scraping | Source Select |
-|:--------:|:-------------:|
-| ![Scraping](https://i.imgur.com/wZukP7n.jpg) | ![Source Select](https://i.imgur.com/sqgtzXg.png) |
+|:---:|:---:|
+| ![Scraping](screenshots/scraping.jpg) | ![Source Select](screenshots/source-select.jpg) |
 
-| Resolving | Provider Manager |
-|:---------:|:----------------:|
-| ![Resolving](https://i.imgur.com/ADKZ16Y.png) | ![Provider Manager](https://i.imgur.com/TagHvjP.png) |
+| Skip Outro | Filters |
+|:---:|:---:|
+| ![Skip Outro](screenshots/skip-outro.jpg) | ![Filters](screenshots/filters.jpg) |
 
-## Skinned Windows
+| Sorting | Release Calendar |
+|:---:|:---:|
+| ![Sorting](screenshots/sorting.jpg) | ![Release Calendar](screenshots/calendar.jpg) |
 
-This theme includes custom layouts for:
+| Rating | Provider Packages |
+|:---:|:---:|
+| ![Rating](screenshots/rating.jpg) | ![Provider Packages](screenshots/providers.jpg) |
 
-- SmartPlay / Playing Next (`playing_next.xml`)
-- Scraping (`get_sources.xml`)
-- Source Select (`source_select.xml`)
-- Resolving (`resolver.xml`)
-- Provider Manager (`provider_packages.xml`)
-- Provider Package Config (`configure_provider_package.xml`)
-- Custom Providers (`custom_providers.xml`)
-- Still Watching (`still_watching.xml`)
-- Skip Segment (`skip_segment.xml`)
-- Skip Outro (`skip_outro.xml`)
-- Persistent Background (`persistent_background.xml`)
+## Skinned windows
 
-Windows not included in this theme fall back to the Prism Default skin.
+Every window Prism can theme is included:
+
+- **Playback:** `get_sources.xml`, `persistent_background.xml`, `resolver.xml`, `source_select.xml`, `manual_caching.xml`, `playing_next.xml`, `skip_outro.xml`, `skip_segment.xml`, `still_watching.xml`
+- **Library:** `library_select.xml`, `library_filter.xml`, `release_calendar.xml`, `rating.xml`
+- **Settings:** `sort_select.xml`, `filter_select.xml`, `locale_select.xml`, `color_picker.xml`
+- **Tools:** `provider_packages.xml`, `configure_provider_package.xml`, `download_manager.xml`, `download_file_picker.xml`, `release_notes.xml`, `auth_progress.xml`
 
 ## Requirements
 
-- **Prism** 2.x or greater
-- **Artic Zephyr** (latest repository version)
-
-> This theme is a modified version of PrismTheme-PrismMod-Full. Use at your own risk with other Kodi skins.
-
-The text highlight color is controlled by Prism's **Select Text Highlight Color** setting (Prism Settings → Interface).
+- **Prism 5.0.96** or newer
+- **Arctic: Zephyr - Reloaded** as your active Kodi skin. The theme uses the skin's own fonts, colours and images, so it looks wrong on any other skin.
 
 ## Install
 
-**Web Location:**
-
 1. Go to **Prism → Tools → Theme Manager → Install Theme → Web Location**
-2. Enter this URL:
+2. Enter this address:
 
 ```
 https://github.com/Goldenfreddy0703/prism.theme.az/zipball/main/
 ```
 
-**Browse:**
+Or download the zip from that address and choose **Browse** instead of **Web Location**.
 
-1. Download the zip from the URL above
-2. Go to **Prism → Tools → Theme Manager → Install Theme → Browse**
-3. Select the downloaded zip file
-
-## Post-Install
-
-1. Go to **Prism → Tools → Theme Manager**
-2. Select this theme from the list
-3. Confirm **Artic Zephyr** is your active Kodi skin
-
-To switch back, select **Prism Default** in Theme Manager.
+Then pick the theme in **Prism → Tools → Theme Manager**. To go back, pick **Prism Default** there.
 
 ## Credits
 
-- Drinfernoo and SerpentDrago for PrismTheme-PrismMod-Full
-- Jurialmunkey for Artic Zephyr
+- jurialmunkey, beatmasterRS for Arctic: Zephyr - Reloaded. See [CREDITS.md](CREDITS.md).
+- Drinfernoo and SerpentDrago for PrismTheme-PrismMod-Full, which the first Prism themes were based on.
 
-The creator of this theme is not affiliated with Prism, Artic Zephyr, or Kodi.
+This theme is not made or supported by the makers of Arctic: Zephyr - Reloaded or Kodi.
 
 ## License
 
-Licensed under the [GPL-3.0 License](https://opensource.org/licenses/GPL-3.0).
+[GPL-3.0](https://opensource.org/licenses/GPL-3.0)
