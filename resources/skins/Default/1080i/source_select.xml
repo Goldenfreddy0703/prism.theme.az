@@ -370,7 +370,7 @@
 				<control type="label">
 					<left>152</left>
 					<top>0</top>
-					<width>766</width>
+					<width>646</width>
 					<height>48</height>
 					<font>TinyBold2</font>
 					<textcolor>B3bbbbbb</textcolor>
@@ -379,9 +379,9 @@
 					<label>$LOCALIZE[369]</label>
 				</control>
 				<control type="label">
-					<left>940</left>
+					<left>820</left>
 					<top>0</top>
-					<width>250</width>
+					<width>240</width>
 					<height>48</height>
 					<font>TinyBold2</font>
 					<textcolor>B3bbbbbb</textcolor>
@@ -390,9 +390,9 @@
 					<label>$LOCALIZE[291]</label>
 				</control>
 				<control type="label">
-					<left>1200</left>
+					<left>1080</left>
 					<top>0</top>
-					<width>210</width>
+					<width>200</width>
 					<height>48</height>
 					<font>TinyBold2</font>
 					<textcolor>B3bbbbbb</textcolor>
@@ -401,15 +401,26 @@
 					<label>$LOCALIZE[292]</label>
 				</control>
 				<control type="label">
-					<left>1420</left>
+					<left>1300</left>
 					<top>0</top>
-					<width>210</width>
+					<width>230</width>
 					<height>48</height>
 					<font>TinyBold2</font>
 					<textcolor>B3bbbbbb</textcolor>
 					<align>left</align>
 					<aligny>center</aligny>
 					<label>$LOCALIZE[19348]</label>
+				</control>
+				<control type="label">
+					<left>1540</left>
+					<top>0</top>
+					<width>100</width>
+					<height>48</height>
+					<font>TinyBold2</font>
+					<textcolor>B3bbbbbb</textcolor>
+					<align>right</align>
+					<aligny>center</aligny>
+					<label>$ADDON[plugin.video.prism 30486]</label>
 				</control>
 				<control type="label">
 					<left>1640</left>
@@ -494,7 +505,7 @@
 						<control type="label">
 							<left>152</left>
 							<top>0</top>
-							<width>766</width>
+							<width>646</width>
 							<height>58</height>
 							<font>Mini</font>
 							<textcolor>PanelWhite100</textcolor>
@@ -503,9 +514,9 @@
 							<label>$INFO[ListItem.Property(release_title)]</label>
 						</control>
 						<control type="label">
-							<left>940</left>
+							<left>820</left>
 							<top>0</top>
-							<width>250</width>
+							<width>240</width>
 							<height>58</height>
 							<font>Mini</font>
 							<textcolor>PanelWhite70</textcolor>
@@ -514,9 +525,9 @@
 							<label>$INFO[ListItem.Property(info.hdrcodec_text),,   ]$INFO[ListItem.Property(info.videocodec_text),,   ]</label>
 						</control>
 						<control type="label">
-							<left>1200</left>
+							<left>1080</left>
 							<top>0</top>
-							<width>210</width>
+							<width>200</width>
 							<height>58</height>
 							<font>Mini</font>
 							<textcolor>PanelWhite70</textcolor>
@@ -525,15 +536,26 @@
 							<label>$INFO[ListItem.Property(info.audiocodec_text),,   ]$INFO[ListItem.Property(info.audiochannels_text),,   ]</label>
 						</control>
 						<control type="label">
-							<left>1420</left>
+							<left>1300</left>
 							<top>0</top>
-							<width>210</width>
+							<width>230</width>
 							<height>58</height>
 							<font>Mini</font>
 							<textcolor>PanelWhite70</textcolor>
 							<align>left</align>
 							<aligny>center</aligny>
 							<label>[CAPITALIZE]$INFO[ListItem.Property(provider)]$INFO[ListItem.Property(debrid_provider),   ·   ][/CAPITALIZE]</label>
+						</control>
+						<control type="label">
+							<left>1540</left>
+							<top>0</top>
+							<width>100</width>
+							<height>58</height>
+							<font>Mini</font>
+							<textcolor>PanelWhite70</textcolor>
+							<align>right</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Property(seeds)]</label>
 						</control>
 						<control type="label">
 							<left>1640</left>
@@ -606,7 +628,7 @@
 						<control type="label">
 							<left>152</left>
 							<top>0</top>
-							<width>766</width>
+							<width>646</width>
 							<height>58</height>
 							<font>Mini</font>
 							<textcolor>PanelWhite100</textcolor>
@@ -615,9 +637,9 @@
 							<label>$INFO[ListItem.Property(release_title)]</label>
 						</control>
 						<control type="label">
-							<left>940</left>
+							<left>820</left>
 							<top>0</top>
-							<width>250</width>
+							<width>240</width>
 							<height>58</height>
 							<font>Mini</font>
 							<textcolor>PanelWhite70</textcolor>
@@ -626,9 +648,9 @@
 							<label>$INFO[ListItem.Property(info.hdrcodec_text),,   ]$INFO[ListItem.Property(info.videocodec_text),,   ]</label>
 						</control>
 						<control type="label">
-							<left>1200</left>
+							<left>1080</left>
 							<top>0</top>
-							<width>210</width>
+							<width>200</width>
 							<height>58</height>
 							<font>Mini</font>
 							<textcolor>PanelWhite70</textcolor>
@@ -637,15 +659,26 @@
 							<label>$INFO[ListItem.Property(info.audiocodec_text),,   ]$INFO[ListItem.Property(info.audiochannels_text),,   ]</label>
 						</control>
 						<control type="label">
-							<left>1420</left>
+							<left>1300</left>
 							<top>0</top>
-							<width>210</width>
+							<width>230</width>
 							<height>58</height>
 							<font>Mini</font>
 							<textcolor>PanelWhite70</textcolor>
 							<align>left</align>
 							<aligny>center</aligny>
 							<label>[CAPITALIZE]$INFO[ListItem.Property(provider)]$INFO[ListItem.Property(debrid_provider),   ·   ][/CAPITALIZE]</label>
+						</control>
+						<control type="label">
+							<left>1540</left>
+							<top>0</top>
+							<width>100</width>
+							<height>58</height>
+							<font>Mini</font>
+							<textcolor>PanelWhite70</textcolor>
+							<align>right</align>
+							<aligny>center</aligny>
+							<label>$INFO[ListItem.Property(seeds)]</label>
 						</control>
 						<control type="label">
 							<left>1640</left>
@@ -733,7 +766,7 @@
 						<control type="label">
 							<left>152</left>
 							<top>0</top>
-							<width>766</width>
+							<width>646</width>
 							<height>58</height>
 							<font>TinyBold2</font>
 							<textcolor>FFFFFFFF</textcolor>
@@ -743,9 +776,9 @@
 							<label>$INFO[ListItem.Property(release_title)]</label>
 						</control>
 						<control type="label">
-							<left>940</left>
+							<left>820</left>
 							<top>0</top>
-							<width>250</width>
+							<width>240</width>
 							<height>58</height>
 							<font>Mini</font>
 							<textcolor>FFFFFFFF</textcolor>
@@ -755,9 +788,9 @@
 							<label>$INFO[ListItem.Property(info.hdrcodec_text),,   ]$INFO[ListItem.Property(info.videocodec_text),,   ]</label>
 						</control>
 						<control type="label">
-							<left>1200</left>
+							<left>1080</left>
 							<top>0</top>
-							<width>210</width>
+							<width>200</width>
 							<height>58</height>
 							<font>Mini</font>
 							<textcolor>FFFFFFFF</textcolor>
@@ -767,9 +800,9 @@
 							<label>$INFO[ListItem.Property(info.audiocodec_text),,   ]$INFO[ListItem.Property(info.audiochannels_text),,   ]</label>
 						</control>
 						<control type="label">
-							<left>1420</left>
+							<left>1300</left>
 							<top>0</top>
-							<width>210</width>
+							<width>230</width>
 							<height>58</height>
 							<font>Mini</font>
 							<textcolor>FFFFFFFF</textcolor>
@@ -777,6 +810,18 @@
 							<aligny>center</aligny>
 							<scroll>true</scroll>
 							<label>[CAPITALIZE]$INFO[ListItem.Property(provider)]$INFO[ListItem.Property(debrid_provider),   ·   ][/CAPITALIZE]</label>
+						</control>
+						<control type="label">
+							<left>1540</left>
+							<top>0</top>
+							<width>100</width>
+							<height>58</height>
+							<font>Mini</font>
+							<textcolor>FFFFFFFF</textcolor>
+							<align>right</align>
+							<aligny>center</aligny>
+							<scroll>true</scroll>
+							<label>$INFO[ListItem.Property(seeds)]</label>
 						</control>
 						<control type="label">
 							<left>1640</left>
